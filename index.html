@@ -1,395 +1,383 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-  <meta name="description" content="Hospedagem da República Flor de Liz para o Carnaval 2027 em Ouro Preto">
-  <meta name="keywords" content="Carnaval 2027, Ouro Preto, hospedagem, república flor de liz">
-  <meta name="author" content="Reública Flor de Liz">
-  <title>Flor de Liz - Hospedagem Carnaval 2027</title>
-  <link href="https://fonts.googleapis.com/css2?family=Chewy&family=Nunito:wght@300;400;600;800&display=swap" rel="stylesheet">
-  <style>
-    /* ============ VARIAVEIS ============ */
-    :root {
-      --cor-rotulo-morado: #7a5fb5;
-      --cor-lila: #d7b0e8;
-      --cor-rosa: #f22e97;
-      --cor-indigo: #3f18b0;
-      --cor-amarelo: #ffde59;
-      --cor-crema: #f6e08c;
-      --cor-azul-marino: #0f2a6b;
-      --cor-fundo: var(--cor-crema);
-      --cor-texto: var(--cor-azul-marino);
-      --cor-banner: linear-gradient(135deg, var(--cor-indigo), var(--cor-azul-marino));
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<meta name="description" content="Hospedagem da República Flor de Liz para o Carnaval 2027 em Ouro Preto">
+<meta name="keywords" content="Carnaval 2027, Ouro Preto, hospedagem, república flor de liz">
+<meta name="author" content="Reública Flor de Liz">
+<title>Flor de Liz - Hospedagem Carnaval 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Chewy&family=Nunito:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cor-rotulo-morado: #7a5fb5;
+  --cor-lila: #d7b0e8;
+  --cor-rosa: #f22e97;
+  --cor-indigo: #3f18b0;
+  --cor-amarelo: #ffde59;
+  --cor-crema: #f6e08c;
+  --cor-azul-marino: #0f2a6b;
+  --cor-fundo: var(--cor-crema);
+  --cor-texto: var(--cor-azul-marino);
+  --cor-banner: linear-gradient(135deg, var(--cor-indigo), var(--cor-azul-marino));
+}
 
-    /* ============ RESET E BASE ============ */
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-    html {
-      scroll-behavior: smooth;
-    }
+html {
+  scroll-behavior: smooth;
+}
 
-    body {
-      font-family: 'Nunito', sans-serif;
-      line-height: 1.6;
-      color: var(--cor-texto);
-      background: var(--cor-fundo);
-    }
+body {
+  font-family: 'Nunito', sans-serif;
+  line-height: 1.6;
+  color: var(--cor-texto);
+  background: var(--cor-fundo);
+}
 
-    h1, h2, h3, h4, h5, h6 {
-      font-family: 'Chewy', cursive;
-      line-height: 1.3;
-    }
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Chewy', cursive;
+  line-height: 1.3;
+}
 
-    /* ============ UTILIDADES ============ */
-    .container {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
 
-    .section-padding {
-      padding: 60px 0;
-    }
+.section-padding {
+  padding: 60px 0;
+}
 
-    .btn {
-      display: inline-block;
-      padding: 12px 28px;
-      border-radius: 4px;
-      text-decoration: none;
-      font-family: 'Nunito', sans-serif;
-      font-weight: 600;
-      font-size: 0.95rem;
-      transition: all 0.3s ease;
-      border: none;
-      cursor: pointer;
-    }
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
 
-    .btn-primario {
-      background: var(--cor-rosa);
-      color: #fff;
-    }
+.btn-primario {
+  background: var(--cor-rosa);
+  color: #fff;
+}
 
-    .btn-primario:hover {
-      background: #e62288;
-      transform: translateY(-2px);
-      box-shadow: 0 4px 12px rgba(242, 46, 151, 0.3);
-    }
+.btn-primario:hover {
+  background: #e62288;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(242, 46, 151, 0.3);
+}
 
-    .btn-secundario {
-      background: transparent;
-      color: var(--cor-indigo);
-      border: 2px solid var(--cor-indigo);
-      margin-top: 12px;
-    }
+.btn-secundario {
+  background: transparent;
+  color: var(--cor-indigo);
+  border: 2px solid var(--cor-indigo);
+  margin-top: 12px;
+}
 
-    .btn-secundario:hover {
-      background: var(--cor-indigo);
-      color: #fff;
-    }
+.btn-secundario:hover {
+  background: var(--cor-indigo);
+  color: #fff;
+}
 
-    .link-whatsapp {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      color: var(--cor-rosa);
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.9rem;
-      margin-top: 8px;
-    }
+.link-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--cor-rosa);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
 
-    .link-whatsapp:hover {
-      color: #e62288;
-    }
+.link-whatsapp:hover {
+  color: #e62288;
+}
 
-    /* ============ HEADER / PORTADA ============ */
-    .hero {
-      position: relative;
-      padding: 100px 20px 60px;
-      text-align: center;
-    }
+.hero {
+  position: relative;
+  padding: 100px 20px 60px;
+  text-align: center;
+}
 
-    .hero::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background: var(--cor-lila);
-      opacity: 0.3;
-      z-index: -1;
-    }
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--cor-lila);
+  opacity: 0.3;
+  z-index: -1;
+}
 
-    .hero h1 {
-      font-size: 2.8rem;
-      margin-bottom: 20px;
-      color: #fff;
-    }
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  color: #fff;
+}
 
-    .hero p {
-      font-size: 1.25rem;
-      margin-bottom: 40px;
-      max-width: 850px;
-      margin-left: auto;
-      margin-right: auto;
-      color: rgba(255, 255, 255, 0.9);
-    }
+.hero p {
+  font-size: 1.25rem;
+  margin-bottom: 40px;
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+  color: rgba(255, 255, 255, 0.9);
+}
 
-    .hero .btn-ver-pacotes {
-      padding: 14px 40px;
-      font-size: 1.1rem;
-    }
+.hero .btn-ver-pacotes {
+  padding: 14px 40px;
+  font-size: 1.1rem;
+}
 
-    /* ============ SEÇÃO PAQUETES ============ */
-    .section-pacotes {
-      background: var(--cor-fundo);
-    }
+.section-pacotes {
+  background: var(--cor-fundo);
+}
 
-    .section-pacotes h2 {
-      font-size: 2.2rem;
-      margin-bottom: 48px;
-      color: var(--cor-indigo);
-      text-align: center;
-    }
+.section-pacotes h2 {
+  font-size: 2.2rem;
+  margin-bottom: 48px;
+  color: var(--cor-indigo);
+  text-align: center;
+}
 
-    .grid-pacotes {
-      display: grid;
-      gap: 24px;
-    }
+.grid-pacotes {
+  display: grid;
+  gap: 24px;
+}
 
-    @media (min-width: 480px) {
-      .grid-pacotes {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
+@media (min-width: 480px) {
+  .grid-pacotes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 
-    @media (min-width: 768px) {
-      .grid-pacotes {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
+@media (min-width: 768px) {
+  .grid-pacotes {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
 
-    @media (min-width: 1200px) {
-      .grid-pacotes {
-        grid-template-columns: repeat(5, 1fr);
-      }
-    }
+@media (min-width: 1200px) {
+  .grid-pacotes {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
 
-    .tarjeta-paquete {
-      background: #fff;
-      border-radius: 12px;
-      padding: 30px 24px;
-      text-align: center;
-      transition: all 0.3s ease;
-      border: 1px solid var(--cor-lila);
-      position: relative;
-      overflow: hidden;
-    }
+.tarjeta-paquete {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px 24px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid var(--cor-lila);
+  position: relative;
+  overflow: hidden;
+}
 
-    .tarjeta-paquete::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 4px;
-      background: var(--cor-rosa);
-      transform: scaleX(0);
-      transition: transform 0.3s ease;
-    }
+.tarjeta-paquete::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--cor-rosa);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
 
-    .tarjeta-paquete:hover::before {
-      transform: scaleX(1);
-    }
+.tarjeta-paquete:hover::before {
+  transform: scaleX(1);
+}
 
-    .tarjeta-paquete:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.1);
-    }
+.tarjeta-paquete:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.1);
+}
 
-    .tarjeta-imagem {
-      width: 100%;
-      height: 110px;
-      background: var(--cor-lila);
-      border-radius: 10px 10px 0 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: -30px -30px 24px;
-      color: var(--cor-azul-marino);
-      font-family: 'Chewy', cursive;
-      font-size: 1.3rem;
-    }
+.tarjeta-imagem {
+  width: 100%;
+  height: 110px;
+  background: var(--cor-lila);
+  border-radius: 10px 10px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: -30px -30px 24px;
+  color: var(--cor-azul-marino);
+  font-family: 'Chewy', cursive;
+  font-size: 1.3rem;
+}
 
-    .tarjeta-contenido {
-      padding-top: 12px;
-    }
+.tarjeta-contenido {
+  padding-top: 12px;
+}
 
-    .tarjeta-contenido h3 {
-      font-size: 1.4rem;
-      margin-bottom: 24px;
-      color: var(--cor-indigo);
-    }
+.tarjeta-contenido h3 {
+  font-size: 1.4rem;
+  margin-bottom: 24px;
+  color: var(--cor-indigo);
+}
 
-    .tarjeta-contenido table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-bottom: 20px;
-    }
+.tarjeta-contenido table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
 
-    .tarjeta-contenido th,
-    .tarjeta-contenido td {
-      padding: 10px 6px;
-      border-bottom: 1px solid var(--cor-lila);
-      font-size: 0.875rem;
-    }
+.tarjeta-contenido th,
+.tarjeta-contenido td {
+  padding: 10px 6px;
+  border-bottom: 1px solid var(--cor-lila);
+  font-size: 0.875rem;
+}
 
-    .tarjeta-contenido th {
-      font-weight: 600;
-      color: var(--cor-indigo);
-      text-transform: uppercase;
-      font-size: 0.75rem;
-      letter-spacing: 0.5px;
-    }
+.tarjeta-contenido th {
+  font-weight: 600;
+  color: var(--cor-indigo);
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.5px;
+}
 
-    .tarjeta-contenido td {
-      color: var(--cor-texto);
-    }
+.tarjeta-contenido td {
+  color: var(--cor-texto);
+}
 
-    .tarjeta-contenido .td-diaria {
-      color: var(--cor-rosa);
-      font-weight: 700;
-      font-size: 1.1rem;
-    }
+.tarjeta-contenido .td-diaria {
+  color: var(--cor-rosa);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
 
-    .tarjeta-contenido .td-total {
-      color: var(--cor-azul-marino);
-      font-weight: 700;
-      font-size: 1.2rem;
-    }
+.tarjeta-contenido .td-total {
+  color: var(--cor-azul-marino);
+  font-weight: 700;
+  font-size: 1.2rem;
+}
 
-    .tarjeta-contenido .aviso-blanco {
-      font-size: 0.75rem;
-      color: #666;
-      margin-top: 12px;
-    }
+.tarjeta-contenido .aviso-blanco {
+  font-size: 0.75rem;
+  color: #666;
+  margin-top: 12px;
+}
 
-    .tarjeta-contenido .btn-whatsapp {
-      display: inline-block;
-      padding: 10px 24px;
-      margin-top: 16px;
-      background: var(--cor-rosa);
-      color: #fff;
-      border-radius: 25px;
-      font-size: 0.875rem;
-    }
+.tarjeta-contenido .btn-whatsapp {
+  display: inline-block;
+  padding: 10px 24px;
+  margin-top: 16px;
+  background: var(--cor-rosa);
+  color: #fff;
+  border-radius: 25px;
+  font-size: 0.875rem;
+}
 
-    .tarjeta-contenido .btn-whatsapp:hover {
-      background: #e62288;
-      transform: translateY(-1px);
-    }
+.tarjeta-contenido .btn-whatsapp:hover {
+  background: #e62288;
+  transform: translateY(-1px);
+}
 
-    /* Special note for Taz-mania */
-    .tarjeta-paquete[data-pacote="5"] .aviso-blanco {
-      color: var(--cor-rosa);
-      font-weight: 600;
-      font-size: 0.8rem;
-      background: rgba(242, 46, 151, 0.1);
-      padding: 8px 12px;
-      border-radius: 4px;
-      margin-top: 12px;
-      display: inline-block;
-    }
+.tarjeta-paquete[data-pacote="5"] .aviso-blanco {
+  color: var(--cor-rosa);
+  font-weight: 600;
+  font-size: 0.8rem;
+  background: rgba(242, 46, 151, 0.1);
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin-top: 12px;
+  display: inline-block;
+}
 
-    /* ============ SEÇÃO LOCALIZAÇÃO ============ */
-    .section-lugar {
-      background: var(--cor-azul-marino);
-      color: #fff;
-    }
+.section-lugar {
+  background: var(--cor-azul-marino);
+  color: #fff;
+}
 
-    .section-lugar h2 {
-      font-size: 2.2rem;
-      margin-bottom: 32px;
-      color: #fff;
-      text-align: center;
-    }
+.section-lugar h2 {
+  font-size: 2.2rem;
+  margin-bottom: 32px;
+  color: #fff;
+  text-align: center;
+}
 
-    .lugar-info p {
-      font-size: 1.1rem;
-      margin-bottom: 24px;
-    }
+.lugar-info p {
+  font-size: 1.1rem;
+  margin-bottom: 24px;
+}
 
-    /* ============ RODAPÉ ============ */
-    .footer {
-      background: var(--cor-indigo);
-      color: #fff;
-      padding: 40px 0;
-    }
+.footer {
+  background: var(--cor-indigo);
+  color: #fff;
+  padding: 40px 0;
+}
 
-    .footer p {
-      margin-bottom: 24px;
-      font-size: 1rem;
-    }
+.footer p {
+  margin-bottom: 24px;
+  font-size: 1rem;
+}
 
-    .footer .whatsapp {
-      display: inline-block;
-      padding: 14px 36px;
-      background: var(--cor-rosa);
-      color: #fff;
-      border-radius: 25px;
-      text-decoration: none;
-      font-family: 'Nunito', sans-serif;
-      font-weight: 600;
-      font-size: 1rem;
-      transition: all 0.3s ease;
-    }
+.footer .whatsapp {
+  display: inline-block;
+  padding: 14px 36px;
+  background: var(--cor-rosa);
+  color: #fff;
+  border-radius: 25px;
+  text-decoration: none;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
 
-    .footer .whatsapp:hover {
-      background: #e62288;
-      transform: translateY(-2px);
-      box-shadow: 0 4px 12px rgba(242, 46, 151, 0.3);
-    }
+.footer .whatsapp:hover {
+  background: #e62288;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(242, 46, 151, 0.3);
+}
 
-    /* ============ ANIMAÇÕES ============ */
-    .fade-in {
-      opacity: 0;
-      transform: translateY(30px);
-      transition: opacity 0.6s ease, transform 0.6s ease;
-    }
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
 
-    .fade-in.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
 
-    /* ============ RESPONSIVE ADICIONAL ============ */
-    @media (max-width: 480px) {
-      .hero h1 { font-size: 2.2rem; }
-      .hero p { font-size: 1.1rem; padding: 0 10px; }
-      .section-padding { padding: 40px 0; }
-      .tarjeta-paquete { padding: 20px 16px; }
-      .tarjeta-imagem { height: 90px; font-size: 1.1rem; }
-      .tarjeta-contenido h3 { font-size: 1.2rem; }
-      .footer .whatsapp { padding: 12px 28px; font-size: 0.9rem; }
-    }
+@media (max-width: 480px) {
+  .hero h1 { font-size: 2.2rem; }
+  .hero p { font-size: 1.1rem; padding: 0 10px; }
+  .section-padding { padding: 40px 0; }
+  .tarjeta-paquete { padding: 20px 16px; }
+  .tarjeta-imagem { height: 90px; font-size: 1.1rem; }
+  .tarjeta-contenido h3 { font-size: 1.2rem; }
+  .footer .whatsapp { padding: 12px 28px; font-size: 0.9rem; }
+}
 
-    /* Focus states for accessibility */
-    a:focus, button:focus {
-      outline: 2px solid var(--cor-rosa);
-      outline-offset: 2px;
-    }
-  </style>
+a:focus, button:focus {
+  outline: 2px solid var(--cor-rosa);
+  outline-offset: 2px;
+}
+</style>
 </head>
 <body>
 
-  <!-- ============ PORTADA ============ -->
   <section class="hero">
     <div class="container">
       <h1>Hospedagem Carnaval, Ouro Preto - 2027</h1>
@@ -398,13 +386,11 @@
     </div>
   </section>
 
-  <!-- ============ PAQUETES ============ -->
   <section class="section-pacotes" id="pacotes">
     <div class="container">
       <h2>Pacotes de Hospedagem</h2>
       <div class="grid-pacotes">
 
-        <!-- Pacote 1: Liz -->
         <article class="tarjeta-paquete fade-in" data-pacote="1">
           <div class="tarjeta-imagem">Liz</div>
           <div class="tarjeta-contenido">
@@ -436,7 +422,6 @@
           </div>
         </article>
 
-        <!-- Pacote 2: Flor -->
         <article class="tarjeta-paquete fade-in" data-pacote="2">
           <div class="tarjeta-imagem">Flor</div>
           <div class="tarjeta-contenido">
@@ -468,7 +453,6 @@
           </div>
         </article>
 
-        <!-- Pacote 3: Pétala -->
         <article class="tarjeta-paquete fade-in" data-pacote="3">
           <div class="tarjeta-imagem">Pétala</div>
           <div class="tarjeta-contenido">
@@ -500,7 +484,6 @@
           </div>
         </article>
 
-        <!-- Pacote 4: Mudinha -->
         <article class="tarjeta-paquete fade-in" data-pacote="4">
           <div class="tarjeta-imagem">Mudinha</div>
           <div class="tarjeta-contenido">
@@ -532,7 +515,6 @@
           </div>
         </article>
 
-        <!-- Pacote 5: Taz-mania -->
         <article class="tarjeta-paquete fade-in" data-pacote="5">
           <div class="tarjeta-imagem">Taz-mania</div>
           <div class="tarjeta-contenido">
@@ -568,7 +550,6 @@
     </div>
   </section>
 
-  <!-- ============ LOCALIZAÇÃO ============ -->
   <section class="section-lugar">
     <div class="container">
       <h2>Localização</h2>
@@ -578,22 +559,20 @@
     </div>
   </section>
 
-  <!-- ============ RODAPÉ ============ -->
   <footer class="footer">
     <div class="container">
       <p>Reserve sua hospedagem. Entre em contato!</p>
       <a href="https://wa.me/+553172185257" class="whatsapp" target="_blank">
-        WhatsApp: +55 31 7218-5257
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="margin-left: 8px;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="margin-right: 8px;">
           <path d="M17.1 15.5c-.6.6-1.5.6-2.1 0l-1.2-1.2c-.6-.6-.6-1.6 0-2.2l1.2-1.2c.6-.6 1.6-.6 2.2 0.2.6.6.6 1.6.2 2.2l-1.4 1.4zm1.8-2.8c-.6.6-1.5.6-2.1 0l-1.2-1.2c-.6-.6-.6-1.6 0-2.2l1.2-1.2c.6-.6 1.6-.6 2.2 0.2.6.6.6 1.6.2 2.2l-1.4 1.4z"/>
           <path d="M8.6 5.7c-.3.6-.5 1.3-.5 2.1v.1c0 .9.4 1.6 1 2h5.9c.6 0 1-.5 1-1v-.1c0-.8-.5-1.5-1-1.9h-2.1l-.3-1.4H5.9l-.3 1.4H3.5zM6.1 13.3c-.3.6-.5 1.3-.5 2.1v.1c0 .9.4 1.6 1 2h.7l.2 1.3h11.6l.2-1.3h.7c0-.9.5-1.6 1-2v-.1c0-.8-.5-1.5-1-1.9h-2.1z"/>
         </svg>
+        WhatsApp
       </a>
     </div>
   </footer>
 
   <script>
-    // Inicialização simples de animações on scroll
     document.addEventListener('DOMContentLoaded', function() {
       const elements = document.querySelectorAll('.fade-in');
       
