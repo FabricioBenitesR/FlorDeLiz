@@ -1,622 +1,135 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-<meta name="description" content="Hospedagem da República Flor de Liz para o Carnaval 2027 em Ouro Preto">
-<meta name="keywords" content="Carnaval 2027, Ouro Preto, hospedagem, república flor de liz">
-<meta name="author" content="Reública Flor de Liz">
-<title>Flor de Liz - Hospedagem Carnaval 2027</title>
-<link href="https://fonts.googleapis.com/css2?family=Chewy&family=Nunito:wght@300;400;600;800&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>República Flor de Liz | Carnaval Ouro Preto 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chewy&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
 <style>
-:root {
-  --cor-rotulo-morado: #7a5fb5;
-  --cor-lila: #d7b0e8;
-  --cor-rosa: #f22e97;
-  --cor-indigo: #3f18b0;
-  --cor-amarelo: #ffde59;
-  --cor-crema: #f6e08c;
-  --cor-azul-marino: #0f2a6b;
-  --cor-fundo: var(--cor-crema);
-  --cor-texto: var(--cor-azul-marino);
-  --cor-banner: linear-gradient(135deg, var(--cor-indigo), var(--cor-azul-marino));
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: 'Nunito', sans-serif;
-  line-height: 1.6;
-  color: var(--cor-texto);
-  background: var(--cor-fundo);
-}
-
-h1, h2, h3, h4, h5, h6 {
-  font-family: 'Chewy', cursive;
-  line-height: 1.3;
-}
-
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 20px;
-}
-
-.section-padding {
-  padding: 60px 0;
-}
-
-.btn {
-  display: inline-block;
-  padding: 12px 28px;
-  border-radius: 4px;
-  text-decoration: none;
-  font-family: 'Nunito', sans-serif;
-  font-weight: 600;
-  font-size: 0.95rem;
-  transition: all 0.3s ease;
-  border: none;
-  cursor: pointer;
-}
-
-.btn-primario {
-  background: var(--cor-rosa);
-  color: #fff;
-}
-
-.btn-primario:hover {
-  background: #e62288;
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(242, 46, 151, 0.3);
-}
-
-.btn-secundario {
-  background: transparent;
-  color: var(--cor-indigo);
-  border: 2px solid var(--cor-indigo);
-  margin-top: 12px;
-}
-
-.btn-secundario:hover {
-  background: var(--cor-indigo);
-  color: #fff;
-}
-
-.link-whatsapp {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  color: var(--cor-rosa);
-  text-decoration: none;
-  font-weight: 600;
-  font-size: 0.9rem;
-  margin-top: 8px;
-}
-
-.link-whatsapp:hover {
-  color: #e62288;
-}
-
-.hero {
-  position: relative;
-  padding: 100px 20px 60px;
-  text-align: center;
-}
-
-.hero::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: var(--cor-lila);
-  opacity: 0.3;
-  z-index: -1;
-}
-
-.hero h1 {
-  font-size: 2.8rem;
-  margin-bottom: 20px;
-  color: #fff;
-}
-
-.hero p {
-  font-size: 1.25rem;
-  margin-bottom: 40px;
-  max-width: 850px;
-  margin-left: auto;
-  margin-right: auto;
-  color: rgba(255, 255, 255, 0.9);
-}
-
-.hero .btn-ver-pacotes {
-  padding: 14px 40px;
-  font-size: 1.1rem;
-}
-
-.section-pacotes {
-  background: var(--cor-fundo);
-}
-
-.section-pacotes h2 {
-  font-size: 2.2rem;
-  margin-bottom: 48px;
-  color: var(--cor-indigo);
-  text-align: center;
-}
-
-.grid-pacotes {
-  display: grid;
-  gap: 24px;
-}
-
-@media (min-width: 480px) {
-  .grid-pacotes {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (min-width: 768px) {
-  .grid-pacotes {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
-@media (min-width: 1200px) {
-  .grid-pacotes {
-    grid-template-columns: repeat(4, 1fr);
-  }
-}
-
-.tarjeta-paquete {
-  background: #fff;
-  border-radius: 12px;
-  padding: 30px 24px;
-  text-align: center;
-  transition: all 0.3s ease;
-  border: 1px solid var(--cor-lila);
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  min-height: 420px;
-}
-
-.tarjeta-paquete::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 4px;
-  background: var(--cor-rosa);
-  transform: scaleX(0);
-  transition: transform 0.3s ease;
-}
-
-.tarjeta-paquete:hover::before {
-  transform: scaleX(1);
-}
-
-.tarjeta-paquete:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.1);
-}
-
-.tarjeta-imagem {
-  width: 100%;
-  height: 110px;
-  background: var(--cor-lila);
-  border-radius: 10px 10px 0 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin: -30px -30px 24px;
-  color: var(--cor-azul-marino);
-  font-family: 'Chewy', cursive;
-  font-size: 1.3rem;
-  flex-shrink: 0;
-}
-
-.tarjeta-contenido {
-  flex: 1;
-  padding-top: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.tarjeta-imagem {
-  width: 100%;
-  height: 110px;
-  background: var(--cor-lila);
-  border-radius: 10px 10px 0 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin: -30px -30px 24px;
-  color: var(--cor-azul-marino);
-  font-family: 'Chewy', cursive;
-  font-size: 1.3rem;
-}
-
-.tarjeta-contenido {
-  padding-top: 12px;
-}
-
-.tarjeta-contenido h3 {
-  font-size: 1.4rem;
-  margin-bottom: 24px;
-  color: var(--cor-indigo);
-}
-
-.tarjeta-contenido table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-bottom: 20px;
-}
-
-.tarjeta-contenido th,
-.tarjeta-contenido td {
-  padding: 10px 6px;
-  border-bottom: 1px solid var(--cor-lila);
-  font-size: 0.875rem;
-}
-
-.tarjeta-contenido th {
-  font-weight: 600;
-  color: var(--cor-indigo);
-  text-transform: uppercase;
-  font-size: 0.75rem;
-  letter-spacing: 0.5px;
-}
-
-.tarjeta-contenido td {
-  color: var(--cor-texto);
-}
-
-.tarjeta-contenido .td-diaria {
-  color: var(--cor-rosa);
-  font-weight: 700;
-  font-size: 1.1rem;
-}
-
-.tarjeta-contenido .td-total {
-  color: var(--cor-azul-marino);
-  font-weight: 700;
-  font-size: 1.2rem;
-}
-
-.tarjeta-contenido .aviso-blanco {
-  font-size: 0.75rem;
-  color: #666;
-  margin-top: 12px;
-  flex-shrink: 0;
-}
-
-.tarjeta-contenido .btn-whatsapp {
-  display: inline-block;
-  padding: 10px 24px;
-  margin-top: 16px;
-  background: var(--cor-rosa);
-  color: #fff;
-  border-radius: 25px;
-  font-size: 0.875rem;
-}
-
-.tarjeta-contenido .btn-whatsapp:hover {
-  background: #e62288;
-  transform: translateY(-1px);
-}
-
-.tarjeta-paquete[data-pacote="5"] .aviso-blanco {
-  color: var(--cor-rosa);
-  font-weight: 600;
-  font-size: 0.8rem;
-  background: rgba(242, 46, 151, 0.1);
-  padding: 8px 12px;
-  border-radius: 4px;
-  margin-top: 12px;
-  display: inline-block;
-}
-
-.section-lugar {
-  background: var(--cor-azul-marino);
-  color: #fff;
-}
-
-.section-lugar h2 {
-  font-size: 2.2rem;
-  margin-bottom: 32px;
-  color: #fff;
-  text-align: center;
-}
-
-.lugar-info p {
-  font-size: 1.1rem;
-  margin-bottom: 24px;
-}
-
-.footer {
-  background: var(--cor-indigo);
-  color: #fff;
-  padding: 40px 0;
-}
-
-.footer p {
-  margin-bottom: 24px;
-  font-size: 1rem;
-}
-
-.footer .whatsapp {
-  display: inline-block;
-  padding: 14px 36px;
-  background: var(--cor-rosa);
-  color: #fff;
-  border-radius: 25px;
-  text-decoration: none;
-  font-family: 'Nunito', sans-serif;
-  font-weight: 600;
-  font-size: 1rem;
-  transition: all 0.3s ease;
-}
-
-.footer .whatsapp:hover {
-  background: #e62288;
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(242, 46, 151, 0.3);
-}
-
-.fade-in {
-  opacity: 0;
-  transform: translateY(30px);
-  transition: opacity 0.6s ease, transform 0.6s ease;
-}
-
-.fade-in.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-@media (max-width: 480px) {
-  .hero h1 { font-size: 2.2rem; }
-  .hero p { font-size: 1.1rem; padding: 0 10px; }
-  .section-padding { padding: 40px 0; }
-  .tarjeta-paquete { padding: 20px 16px; }
-  .tarjeta-imagem { height: 90px; font-size: 1.1rem; }
-  .tarjeta-contenido h3 { font-size: 1.2rem; }
-  .footer .whatsapp { padding: 12px 28px; font-size: 0.9rem; }
-}
-
-a:focus, button:focus {
-  outline: 2px solid var(--cor-rosa);
-  outline-offset: 2px;
-}
+:root{--roxo:#7a5fb5;--lilas:#d7b0e8;--rosa:#f22e97;--indigo:#3f18b0;--amarelo:#ffde59;--creme:#f6e08c;--marinho:#0f2a6b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Nunito,system-ui,sans-serif;font-weight:600;color:#fff;line-height:1.4;background:radial-gradient(ellipse 70% 30% at 0 8%,#d7b0e855 60%,transparent 61%),radial-gradient(ellipse 60% 25% at 100% 45%,#d7b0e840 60%,transparent 61%),radial-gradient(ellipse 80% 30% at 10% 85%,#d7b0e845 60%,transparent 61%),var(--roxo);overflow-x:hidden}
+h1,h2,h3,.f{font-family:Chewy,"Comic Sans MS",cursive;font-weight:400;letter-spacing:.02em}
+section{max-width:1040px;margin:0 auto;padding:48px 20px}
+h2{font-size:clamp(2.8rem,10vw,4.5rem);color:var(--amarelo);text-align:center;text-shadow:3px 4px 0 var(--indigo);margin-bottom:28px}
+a.btn{display:inline-block;text-decoration:none;font-family:Chewy,cursive;font-size:1.35rem;padding:12px 26px;border-radius:999px;background:var(--rosa);color:#fff;box-shadow:0 5px 0 var(--indigo);transition:transform .15s}
+a.btn:hover{transform:translateY(-3px)}
+a:focus-visible{outline:3px solid var(--amarelo);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
-  <section class="hero">
-    <div class="container">
-      <h1>Hospedagem Carnaval, Ouro Preto - 2027</h1>
-      <p>Venha se hospedar com a República Flor de Liz</p>
-      <a href="#pacotes" class="btn btn-primario btn-ver-pacotes">Ver pacotes</a>
-    </div>
-  </section>
+<style>
+.hero{text-align:center;padding-top:36px}
+.bandeira{position:relative;max-width:520px;margin:0 auto 28px;filter:drop-shadow(0 10px 0 var(--indigo))}
+.bandeira div{background:var(--rosa);padding:44px 16px 80px;clip-path:polygon(0 0,100% 0,100% 85%,50% 100%,0 85%)}
+.bandeira p{font-size:clamp(2rem,8vw,3rem);color:var(--indigo)}
+.bandeira h1{font-size:clamp(3rem,16vw,6rem);color:var(--amarelo);line-height:1;text-shadow:3px 4px 0 #0003}
+.bandeira .local{font-size:1.9rem;margin-top:12px}
+.chamada{font-size:clamp(1.8rem,6vw,2.6rem);color:var(--amarelo);text-shadow:2px 3px 0 var(--indigo);margin-bottom:24px}
+</style>
+<section class="hero">
+  <div class="bandeira"><div>
+    <p class="f">✦ HOSPEDAGEM ✦</p>
+    <h1>CARNAVAL</h1>
+    <p class="f local">Ouro Preto - 2027</p>
+  </div></div>
+  <p class="f chamada">Venha se hospedar com<br>a República Flor de Liz</p>
+  <a class="btn" href="#pacotes">Ver pacotes</a>
+</section>
 
-  <section class="section-pacotes" id="pacotes">
-    <div class="container">
-      <h2>Pacotes de Hospedagem</h2>
-      <div class="grid-pacotes">
-
-        <article class="tarjeta-paquete fade-in" data-pacote="1">
-          <div class="tarjeta-imagem">Liz</div>
-          <div class="tarjeta-contenido">
-            <h3>Pacote Liz</h3>
-            <table>
-              <thead>
-                <tr>
-                  <th>Nº</th>
-                  <th>Nome</th>
-                  <th>Diárias</th>
-                  <th>Dias</th>
-                  <th>Diária</th>
-                  <th>Total</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>1</td>
-                  <td>Liz</td>
-                  <td>3</td>
-                  <td>Sábado a Terça</td>
-                  <td>R$ 160</td>
-                  <td>R$ 480</td>
-                </tr>
-              </tbody>
-            </table>
-            <a href="https://wa.me/+553172185257?text=Oiii%2C%20tudo%20bem%3F%20Tem%20ainda%20dispon%C3%ADvel%20o%20pacote%201%20(Liz)%3F" class="btn-whatsapp" target="_blank">Reservar no WhatsApp</a>
-            <p class="aviso-blanco">Hospedagem em quarto compartilhado. Grupos acima de 4 pessoas.</p>
-          </div>
-        </article>
-
-        <article class="tarjeta-paquete fade-in" data-pacote="2">
-          <div class="tarjeta-imagem">Flor</div>
-          <div class="tarjeta-contenido">
-            <h3>Pacote Flor</h3>
-            <table>
-              <thead>
-                <tr>
-                  <th>Nº</th>
-                  <th>Nome</th>
-                  <th>Diárias</th>
-                  <th>Dias</th>
-                  <th>Diária</th>
-                  <th>Total</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>2</td>
-                  <td>Flor</td>
-                  <td>4</td>
-                  <td>Sábado a Quarta ou Sexta a Terça</td>
-                  <td>R$ 140</td>
-                  <td>R$ 560</td>
-                </tr>
-              </tbody>
-            </table>
-            <a href="https://wa.me/+553172185257?text=Oiii%2C%20tudo%20bem%3F%20Tem%20ainda%20dispon%C3%ADvel%20o%20pacote%202%20(Flor)%3F" class="btn-whatsapp" target="_blank">Reservar no WhatsApp</a>
-            <p class="aviso-blanco">Hospedagem em quarto compartilhado. Grupos acima de 4 pessoas.</p>
-          </div>
-        </article>
-
-        <article class="tarjeta-paquete fade-in" data-pacote="3">
-          <div class="tarjeta-imagem">Pétala</div>
-          <div class="tarjeta-contenido">
-            <h3>Pacote Pétala</h3>
-            <table>
-              <thead>
-                <tr>
-                  <th>Nº</th>
-                  <th>Nome</th>
-                  <th>Diárias</th>
-                  <th>Dias</th>
-                  <th>Diária</th>
-                  <th>Total</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>3</td>
-                  <td>Pétala</td>
-                  <td>2</td>
-                  <td>Sábado a Segunda ou Domingo a Terça</td>
-                  <td>R$ 180</td>
-                  <td>R$ 360</td>
-                </tr>
-              </tbody>
-            </table>
-            <a href="https://wa.me/+553172185257?text=Oiii%2C%20tudo%20bem%3F%20Tem%20ainda%20dispon%C3%ADvel%20o%20pacote%203%20(P%C3%A9tala)%3F" class="btn-whatsapp" target="_blank">Reservar no WhatsApp</a>
-            <p class="aviso-blanco">Hospedagem em quarto compartilhado. Grupos acima de 4 pessoas.</p>
-          </div>
-        </article>
-
-        <article class="tarjeta-paquete fade-in" data-pacote="4">
-          <div class="tarjeta-imagem">Mudinha</div>
-          <div class="tarjeta-contenido">
-            <h3>Pacote Mudinha</h3>
-            <table>
-              <thead>
-                <tr>
-                  <th>Nº</th>
-                  <th>Nome</th>
-                  <th>Diárias</th>
-                  <th>Dias</th>
-                  <th>Diária</th>
-                  <th>Total</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>4</td>
-                  <td>Mudinha</td>
-                  <td>1</td>
-                  <td>Qualquer dia avulso</td>
-                  <td>R$ 200</td>
-                  <td>R$ 200</td>
-                </tr>
-              </tbody>
-            </table>
-            <a href="https://wa.me/+553172185257?text=Oiii%2C%20tudo%20bem%3F%20Tem%20ainda%20dispon%C3%ADvel%20o%20pacote%204%20(Mudinha)%3F" class="btn-whatsapp" target="_blank">Reservar no WhatsApp</a>
-            <p class="aviso-blanco">Hospedagem em quarto compartilhado. Grupos acima de 4 pessoas.</p>
-          </div>
-        </article>
-
-        <article class="tarjeta-paquete fade-in" data-pacote="5">
-          <div class="tarjeta-imagem">Taz-mania</div>
-          <div class="tarjeta-contenido">
-            <h3>Pacote Taz-mania</h3>
-            <table>
-              <thead>
-                <tr>
-                  <th>Nº</th>
-                  <th>Nome</th>
-                  <th>Diárias</th>
-                  <th>Dias</th>
-                  <th>Diária</th>
-                  <th>Total</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>5</td>
-                  <td>Taz-mania</td>
-                  <td>5</td>
-                  <td>Sexta a Quarta</td>
-                  <td>R$ 120</td>
-                  <td>R$ 600</td>
-                </tr>
-              </tbody>
-            </table>
-            <a href="https://wa.me/+553172185257?text=Oiii%2C%20tudo%20bem%3F%20Tem%20ainda%20dispon%C3%ADvel%20o%20pacote%205%20(Taz-mania)%3F" class="btn-whatsapp" target="_blank">Reservar no WhatsApp</a>
-            <p class="aviso-blanco">Para o bloco vermelho e branco, check-in na quinta-feira. Hospedagem em quarto compartilhado. Grupos acima de 4 personas.</p>
-          </div>
-        </article>
-
+<style>
+.grade{display:flex;flex-wrap:wrap;gap:28px;justify-content:center}
+.card{flex:1 1 280px;max-width:320px;background:var(--creme);color:var(--marinho);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;text-align:center;box-shadow:0 8px 0 var(--indigo)}
+.card h3{background:var(--rosa);color:var(--amarelo);font-size:2.1rem;padding:16px 10px}
+.card h3 small{display:block;font-size:1rem;color:#fff}
+.card .corpo{padding:20px;display:flex;flex-direction:column;gap:8px;align-items:center;flex:1}
+.card .total{font-family:Chewy,cursive;font-size:3.2rem;line-height:1.1}
+.card .dias{font-size:1.15rem;font-weight:800}
+.card .nota{font-size:.95rem;background:#fff9;border-radius:10px;padding:8px}
+.card .btn{margin:auto 0 6px;background:var(--indigo);box-shadow:0 5px 0 var(--marinho)}
+.aviso{margin:40px auto 0;max-width:520px;text-align:center;background:var(--rosa);color:var(--amarelo);padding:16px 20px;border-radius:18px;font-size:1.35rem}
+</style>
+<section id="pacotes">
+  <h2>PACOTES</h2>
+  <div class="grade">
+    <article class="card">
+      <h3><small>Pacote 1</small>Pacote Liz</h3>
+      <div class="corpo">
+        <p class="dias">Sábado a Terça</p>
+        <p>3 diárias de R$ 160,00</p>
+        <p class="total">R$ 480</p>
+        <a class="btn" data-p="1 (Liz)" href="https://wa.me/553172185257?text=Oii%2C%20tudo%20bem%3F%20Vi%20o%20Pacote%20Liz%20pro%20Carnaval%20e%20me%20interessei.%20Ainda%20tem%20vaga%3F" target="_blank" rel="noopener">Reservar no WhatsApp</a>
       </div>
-    </div>
-  </section>
-
-  <section class="section-lugar">
-    <div class="container">
-      <h2>Localização</h2>
-      <div class="lugar-info">
-        <p>Estamos a 5 minutos a pé dos principais blocos e a 15 minutos a pé da Praça Tiradentes.</p>
+    </article>
+    <article class="card">
+      <h3><small>Pacote 2</small>Pacote Flor</h3>
+      <div class="corpo">
+        <p class="dias">Sábado a Quarta<br>ou Sexta a Terça</p>
+        <p>4 diárias de R$ 140,00</p>
+        <p class="total">R$ 560</p>
+        <a class="btn" data-p="2 (Flor)" href="https://wa.me/553172185257?text=Oii%2C%20tudo%20bem%3F%20Vi%20o%20Pacote%20Flor%20pro%20Carnaval%20e%20me%20interessei.%20Ainda%20tem%20vaga%3F" target="_blank" rel="noopener">Reservar no WhatsApp</a>
       </div>
-    </div>
-  </section>
+    </article>
+    <article class="card">
+      <h3><small>Pacote 3</small>Pacote Pétala</h3>
+      <div class="corpo">
+        <p class="dias">Sábado a Segunda<br>ou Domingo a Terça</p>
+        <p>2 diárias de R$ 180,00</p>
+        <p class="total">R$ 360</p>
+        <a class="btn" data-p="3 (Pétala)" href="https://wa.me/553172185257?text=Oii%2C%20tudo%20bem%3F%20Vi%20o%20Pacote%20P%C3%A9tala%20pro%20Carnaval%20e%20me%20interessei.%20Ainda%20tem%20vaga%3F" target="_blank" rel="noopener">Reservar no WhatsApp</a>
+      </div>
+    </article>
+    <article class="card">
+      <h3><small>Pacote 4</small>Pacote Mudinha</h3>
+      <div class="corpo">
+        <p class="dias">Qualquer dia avulso</p>
+        <p>1 diária</p>
+        <p class="total">R$ 200</p>
+        <a class="btn" data-p="4 (Mudinha)" href="https://wa.me/553172185257?text=Oii%2C%20tudo%20bem%3F%20Vi%20o%20Pacote%20Mudinha%20pro%20Carnaval%20e%20me%20interessei.%20Ainda%20tem%20vaga%3F" target="_blank" rel="noopener">Reservar no WhatsApp</a>
+      </div>
+    </article>
+    <article class="card">
+      <h3><small>Pacote 5</small>Pacote Taz-mania</h3>
+      <div class="corpo">
+        <p class="dias">Sexta a Quarta</p>
+        <p>5 diárias de R$ 120,00</p>
+        <p class="total">R$ 600</p>
+        <p class="nota">Para o bloco vermelho e branco, check-in na quinta-feira.</p>
+        <a class="btn" data-p="5 (Taz-mania)" href="https://wa.me/553172185257?text=Oii%2C%20tudo%20bem%3F%20Vi%20o%20Pacote%20Taz-mania%20pro%20Carnaval%20e%20me%20interessei.%20Ainda%20tem%20vaga%3F" target="_blank" rel="noopener">Reservar no WhatsApp</a>
+      </div>
+    </article>
+  </div>
+  <p class="aviso f">Hospedagem em quarto compartilhado.<br>Grupos acima de 4 pessoas.</p>
+</section>
 
-  <footer class="footer">
-    <div class="container">
-      <p>Reserve sua hospedagem. Entre em contato!</p>
-      <a href="https://wa.me/+553172185257" class="whatsapp" target="_blank">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="margin-right: 8px;">
-          <path d="M17.1 15.5c-.6.6-1.5.6-2.1 0l-1.2-1.2c-.6-.6-.6-1.6 0-2.2l1.2-1.2c.6-.6 1.6-.6 2.2 0.2.6.6.6 1.6.2 2.2l-1.4 1.4zm1.8-2.8c-.6.6-1.5.6-2.1 0l-1.2-1.2c-.6-.6-.6-1.6 0-2.2l1.2-1.2c.6-.6 1.6-.6 2.2 0.2.6.6.6 1.6.2 2.2l-1.4 1.4z"/>
-          <path d="M8.6 5.7c-.3.6-.5 1.3-.5 2.1v.1c0 .9.4 1.6 1 2h5.9c.6 0 1-.5 1-1v-.1c0-.8-.5-1.5-1-1.9h-2.1l-.3-1.4H5.9l-.3 1.4H3.5zM6.1 13.3c-.3.6-.5 1.3-.5 2.1v.1c0 .9.4 1.6 1 2h.7l.2 1.3h11.6l.2-1.3h.7c0-.9.5-1.6 1-2v-.1c0-.8-.5-1.5-1-1.9h-2.1z"/>
-        </svg>
-        WhatsApp
-      </a>
-    </div>
-  </footer>
+<style>
+.setas{display:grid;gap:20px;max-width:640px;margin:0 auto}
+.setas p{background:var(--rosa);color:var(--amarelo);font-size:clamp(1.5rem,5vw,2rem);padding:22px 48px 22px 24px;clip-path:polygon(0 0,90% 0,100% 50%,90% 100%,0 100%)}
+.setas p+p{padding:22px 24px 22px 48px;text-align:right;clip-path:polygon(10% 0,100% 0,100% 100%,10% 100%,0 50%)}
+</style>
+<section>
+  <h2>LOCALIZAÇÃO</h2>
+  <div class="setas">
+    <p class="f">5 minutos a pé dos principais blocos</p>
+    <p class="f">15 minutos a pé da Praça Tiradentes</p>
+  </div>
+</section>
 
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      const elements = document.querySelectorAll('.fade-in');
-      
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-          }
-        });
-      }, {
-        threshold: 0.1,
-        rootMargin: '0px 0px -50px 0px'
-      });
-
-      elements.forEach(el => observer.observe(el));
-    });
-  </script>
-
+<style>
+footer{text-align:center;padding:48px 20px 64px;background:var(--indigo)}
+footer h2{margin-bottom:8px}
+footer p{font-size:1.2rem;margin-bottom:22px}
+footer .tel{margin:20px 0 0;font-size:1rem}
+</style>
+<footer>
+  <h2>RESERVE SUA HOSPEDAGEM</h2>
+  <p>Entre em contato!</p>
+  <a class="btn" href="https://wa.me/553172185257?text=Oii%2C%20tudo%20bem%3F%20Queria%20saber%20mais%20sobre%20a%20hospedagem%20pro%20Carnaval.%20Pode%20me%20passar%20as%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  <p class="tel">+55 31 7218-5257 · República Flor de Liz, Ouro Preto</p>
+</footer>
 </body>
 </html>
